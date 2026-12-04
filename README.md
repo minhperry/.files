@@ -1,6 +1,6 @@
 # .files
 
-This is the repo for my dotfiles.
+~This is the repo for my dotfiles.~ Now lives at (my own git)[https://git.minhperry.de/minh/.files].
 
 Uses stow.
 
